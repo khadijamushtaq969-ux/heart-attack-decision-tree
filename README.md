@@ -177,7 +177,7 @@ This application is deployed using **Streamlit Community Cloud**.
 - Source Code: GitHub
 - Framework: Streamlit
 
-**Live Application:** [Open Heart Attack Prediction App](YOUR-STREAMLIT-APP-URL)
+**Live Application:** https://heart-attack-decision-tree-fvjgn8uuv5pjze52jj3fzd.streamlit.app/
 
 ## ⚠️ Disclaimer
 
